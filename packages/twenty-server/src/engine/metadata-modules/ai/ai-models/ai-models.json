@@ -98,72 +98,6 @@
         "isDeprecated": true
       },
       {
-        "name": "gpt-5",
-        "label": "GPT-5",
-        "modelFamily": "GPT",
-        "inputCostPerMillionTokens": 1.25,
-        "outputCostPerMillionTokens": 10,
-        "cachedInputCostPerMillionTokens": 0.125,
-        "contextWindowTokens": 400000,
-        "maxOutputTokens": 128000,
-        "modalities": ["image"],
-        "supportsReasoning": true,
-        "benchmark": {
-          "outputTokensPerSecond": 98,
-          "effort": "high",
-          "measuredAt": "2026-12-09"
-        },
-        "isDeprecated": true
-      },
-      {
-        "name": "gpt-5-mini",
-        "label": "GPT-5 Mini",
-        "modelFamily": "GPT",
-        "inputCostPerMillionTokens": 0.25,
-        "outputCostPerMillionTokens": 2,
-        "cachedInputCostPerMillionTokens": 0.025,
-        "contextWindowTokens": 400000,
-        "maxOutputTokens": 128000,
-        "modalities": ["image"],
-        "supportsReasoning": true,
-        "benchmark": {
-          "outputTokensPerSecond": 96,
-          "effort": "high",
-          "measuredAt": "2026-12-09"
-        },
-        "isDeprecated": true
-      },
-      {
-        "name": "gpt-5-nano",
-        "label": "GPT-5 Nano",
-        "modelFamily": "GPT",
-        "inputCostPerMillionTokens": 0.05,
-        "outputCostPerMillionTokens": 0.4,
-        "cachedInputCostPerMillionTokens": 0.005,
-        "contextWindowTokens": 400000,
-        "maxOutputTokens": 128000,
-        "modalities": ["image"],
-        "supportsReasoning": true,
-        "benchmark": {
-          "outputTokensPerSecond": 122,
-          "effort": "minimal",
-          "measuredAt": "2026-12-09"
-        },
-        "isDeprecated": true
-      },
-      {
-        "name": "gpt-5-pro",
-        "label": "GPT-5 Pro",
-        "modelFamily": "GPT",
-        "inputCostPerMillionTokens": 15,
-        "outputCostPerMillionTokens": 120,
-        "contextWindowTokens": 400000,
-        "maxOutputTokens": 272000,
-        "modalities": ["image"],
-        "supportsReasoning": true,
-        "isDeprecated": true
-      },
-      {
         "name": "gpt-5.1",
         "label": "GPT-5.1",
         "modelFamily": "GPT",
@@ -744,6 +678,26 @@
         }
       },
       {
+        "name": "gpt-6-luna-healthcare",
+        "label": "GPT-6 Luna Healthcare",
+        "modelFamily": "GPT",
+        "inputCostPerMillionTokens": 0.1,
+        "outputCostPerMillionTokens": 0.5,
+        "cachedInputCostPerMillionTokens": 0.01,
+        "cacheCreationCostPerMillionTokens": 0.125,
+        "longContextCost": {
+          "inputCostPerMillionTokens": 0.2,
+          "outputCostPerMillionTokens": 0.75,
+          "thresholdTokens": 272000,
+          "cachedInputCostPerMillionTokens": 0.02,
+          "cacheCreationCostPerMillionTokens": 0.25
+        },
+        "contextWindowTokens": 1050000,
+        "maxOutputTokens": 128000,
+        "modalities": ["image", "pdf"],
+        "supportsReasoning": true
+      },
+      {
         "name": "gpt-6-sol",
         "label": "GPT-6 Sol",
         "modelFamily": "GPT",
@@ -873,6 +827,26 @@
         }
       },
       {
+        "name": "gpt-6.1-terra-healthcare",
+        "label": "GPT-6.1 Terra Healthcare",
+        "modelFamily": "GPT",
+        "inputCostPerMillionTokens": 1,
+        "outputCostPerMillionTokens": 5,
+        "cachedInputCostPerMillionTokens": 0.05,
+        "cacheCreationCostPerMillionTokens": 1.25,
+        "longContextCost": {
+          "inputCostPerMillionTokens": 2,
+          "outputCostPerMillionTokens": 7.5,
+          "thresholdTokens": 272000,
+          "cachedInputCostPerMillionTokens": 0.1,
+          "cacheCreationCostPerMillionTokens": 2.5
+        },
+        "contextWindowTokens": 1050000,
+        "maxOutputTokens": 128000,
+        "modalities": ["image", "pdf"],
+        "supportsReasoning": true
+      },
+      {
         "name": "gpt-6.2-astra",
         "label": "GPT-6.2 Astra",
         "modelFamily": "GPT",
@@ -967,6 +941,46 @@
         "supportsReasoning": true
       },
       {
+        "name": "gpt-6.3-astra",
+        "label": "GPT-6.3 Astra",
+        "modelFamily": "GPT",
+        "inputCostPerMillionTokens": 8,
+        "outputCostPerMillionTokens": 40,
+        "cachedInputCostPerMillionTokens": 0.4,
+        "cacheCreationCostPerMillionTokens": 10,
+        "longContextCost": {
+          "inputCostPerMillionTokens": 16,
+          "outputCostPerMillionTokens": 60,
+          "thresholdTokens": 272000,
+          "cachedInputCostPerMillionTokens": 0.8,
+          "cacheCreationCostPerMillionTokens": 20
+        },
+        "contextWindowTokens": 1050000,
+        "maxOutputTokens": 128000,
+        "modalities": ["image", "pdf", "audio"],
+        "supportsReasoning": true
+      },
+      {
+        "name": "gpt-6.3-astra-healthcare",
+        "label": "GPT-6.3 Astra Healthcare",
+        "modelFamily": "GPT",
+        "inputCostPerMillionTokens": 8,
+        "outputCostPerMillionTokens": 40,
+        "cachedInputCostPerMillionTokens": 0.4,
+        "cacheCreationCostPerMillionTokens": 10,
+        "longContextCost": {
+          "inputCostPerMillionTokens": 16,
+          "outputCostPerMillionTokens": 60,
+          "thresholdTokens": 272000,
+          "cachedInputCostPerMillionTokens": 0.8,
+          "cacheCreationCostPerMillionTokens": 20
+        },
+        "contextWindowTokens": 1050000,
+        "maxOutputTokens": 128000,
+        "modalities": ["image", "pdf", "audio"],
+        "supportsReasoning": true
+      },
+      {
         "name": "gpt-daybreak-blue-latest",
         "label": "Daybreak Blue",
         "modelFamily": "GPT",
@@ -1002,35 +1016,6 @@
         "cacheCreationCostPerMillionTokens": 15.625,
         "contextWindowTokens": 400000,
         "maxOutputTokens": 128000,
-        "modalities": ["image"],
-        "supportsReasoning": true,
-        "isDeprecated": true
-      },
-      {
-        "name": "o3",
-        "label": "o3",
-        "modelFamily": "GPT",
-        "inputCostPerMillionTokens": 2,
-        "outputCostPerMillionTokens": 8,
-        "cachedInputCostPerMillionTokens": 0.5,
-        "contextWindowTokens": 200000,
-        "maxOutputTokens": 100000,
-        "modalities": ["image", "pdf"],
-        "supportsReasoning": true,
-        "benchmark": {
-          "outputTokensPerSecond": 126,
-          "measuredAt": "2026-12-09"
-        },
-        "isDeprecated": true
-      },
-      {
-        "name": "o3-pro",
-        "label": "o3-pro",
-        "modelFamily": "GPT",
-        "inputCostPerMillionTokens": 20,
-        "outputCostPerMillionTokens": 80,
-        "contextWindowTokens": 200000,
-        "maxOutputTokens": 100000,
         "modalities": ["image"],
         "supportsReasoning": true,
         "isDeprecated": true

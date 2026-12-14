@@ -1,6 +1,6 @@
 {
   "source": "artificialanalysis.ai",
-  "measuredAt": "2026-12-09",
+  "measuredAt": "2026-12-14",
   "models": {
     "gpt-4.1": {
       "outputTokensPerSecond": 101,
@@ -58,37 +58,6 @@
         "gpt-4o-mini",
         "b5c1c91a-7474-4409-9a9c-9c2ac45d9eb6",
         "GPT-4o mini"
-      ]
-    },
-    "gpt-5": {
-      "outputTokensPerSecond": 98,
-      "effort": "high",
-      "measuredAt": "2026-12-09",
-      "aliases": [
-        "gpt-5",
-        "48e50f00-1fd1-4acc-b337-61078aa341e6",
-        "GPT-5 (High)"
-      ]
-    },
-    "gpt-5-mini": {
-      "outputTokensPerSecond": 96,
-      "effort": "high",
-      "measuredAt": "2026-12-09",
-      "aliases": [
-        "gpt-5-mini",
-        "29855680-7469-43eb-8b88-cd3fb1d99da3",
-        "GPT-5 mini (High)"
-      ]
-    },
-    "gpt-5-nano": {
-      "outputTokensPerSecond": 122,
-      "effort": "minimal",
-      "measuredAt": "2026-12-09",
-      "aliases": [
-        "gpt-5-nano",
-        "gpt-5-nano-minimal",
-        "05e45a36-b5c6-47a1-8adb-9ddc19add5b3",
-        "GPT-5 nano (Minimal)"
       ]
     },
     "gpt-5.1": {
@@ -767,11 +736,6 @@
         "0904b596-8932-43bd-9b21-324f128e1723",
         "GPT-5.6 Sol (Low)"
       ]
-    },
-    "o3": {
-      "outputTokensPerSecond": 126,
-      "measuredAt": "2026-12-09",
-      "aliases": ["o3", "16c5b637-8bce-4252-81f2-1b87a36a4e4c"]
     },
     "claude-fable-5": {
       "outputTokensPerSecond": 84,
